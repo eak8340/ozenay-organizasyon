@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Özenay Organizasyon | Boğaz’ın Büyüsünde Unutulmaz Anlar</title>
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Özenay Organizasyon - İstanbul Boğazı'nda Düğün, Nikah, Mezuniyet Balosu, Sünnet Şöleni ve Yılbaşı Galası bilet ve teklif sistemi.">
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        function applyTailwindConfig() {
+            if (typeof tailwind !== 'undefined') {
+                tailwind.config = {
+                    theme: {
+                        extend: {
+                            colors: {
+                                navy: {
+                                    950: '#060D1A',
+                                    900: '#0A1428',
+                                    800: '#112240',
+                                    700: '#1B345E',
+                                },
+                                gold: {
+                                    200: '#FBF2D5',
+                                    300: '#F3E5AB',
+                                    400: '#E5C76B',
+                                    500: '#D4AF37',
+                                    600: '#B59020',
+                                }
+                            },
+                            fontFamily: {
+                                sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                                serif: ['"Playfair Display"', 'serif'],
+                            }
+                        }
+                    }
+                };
+            }
+        }
+        applyTailwindConfig();
+        window.addEventListener('load', applyTailwindConfig);
+    </script>
+    <style>
+        /* Fallback renk sınıfları (Tailwind CDN gecikmesine karşı) */
+        .bg-navy-950 { background-color: #060D1A; }
+        .bg-navy-900 { background-color: #0A1428; }
+        .bg-navy-800 { background-color: #112240; }
+        .text-gold-300 { color: #F3E5AB; }
+        .text-gold-400 { color: #E5C76B; }
+        .border-gold-400 { border-color: #E5C76B; }
+        .border-gold-500\/20 { border-color: rgba(212, 175, 55, 0.2); }
+        .border-gold-500\/25 { border-color: rgba(212, 175, 55, 0.25); }
+        .border-gold-500\/35 { border-color: rgba(212, 175, 55, 0.35); }
+        /* Lüks Altın ve Lacivert Özel Stiller */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #F3E5AB 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* iOS Safari Input & Dokunma İyileştirmeleri */
+        input, select, button, a {
+            -webkit-tap-highlight-color: transparent;
+        }
+        input[type="date"] {
+            -webkit-appearance: none;
+            appearance: none;
+            min-height: 48px;
+        }
+        .gold-gradient-bg {
+            background: linear-gradient(135deg, #E5C76B 0%, #D4AF37 55%, #B59020 100%);
+        }
+        .glass-panel {
+            background: rgba(17, 34, 64, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 175, 55, 0.24);
+        }
+        .hero-backdrop {
+            background-color: #0A1428;
+            background-image: 
+                radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 42%),
+                radial-gradient(circle at 88% 25%, rgba(27, 52, 94, 0.85) 0%, transparent 52%),
+                radial-gradient(circle at 50% 95%, rgba(212, 175, 55, 0.09) 0%, transparent 50%);
+        }
+        /* Özel Range Slider Tasarımı */
+        input[type="range"].gold-slider {
+            -webkit-appearance: none;
+            appearance: none;
+            background: rgba(255, 255, 255, 0.12);
+            height: 8px;
+            border-radius: 999px;
+            outline: none;
+        }
+        input[type="range"].gold-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #F3E5AB, #D4AF37);
+            cursor: pointer;
+            border: 2px solid #0A1428;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+        /* Dijital Bilet Kesik Kenar Efekti */
+        .ticket-divider {
+            position: relative;
+        }
+        .ticket-divider::before,
+        .ticket-divider::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background-color: #060D1A;
+            border-radius: 9999px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+        }
+        .ticket-divider::before { left: -12px; }
+        .ticket-divider::after { right: -12px; }
+    </style>
+</head>
+<body class="bg-navy-950 text-slate-100 font-sans antialiased selection:bg-gold-500 selection:text-navy-950 overflow-x-hidden">
+
+    <!-- Üst Duyuru Şeridi -->
+    <div class="bg-navy-900 border-b border-gold-500/25 py-2 px-4 text-center text-xs sm:text-sm text-gold-300 font-medium">
+        <i class="fa-solid fa-crown text-gold-400 mr-1.5"></i>
+        Herkese Açık (Public) Bilet & Teklif Modu Aktif • 2026–2027 Rezervasyonları Başladı!
+    </div>
+
+    <!-- 1. HEADER / NAVİGASYON -->
+    <header class="sticky top-0 z-40 bg-navy-950/85 backdrop-blur-md border-b border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Marka Logosu -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl gold-gradient-bg flex items-center justify-center text-navy-950 shadow-lg group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-anchor text-lg sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block font-serif text-base sm:text-xl font-extrabold tracking-wide gold-gradient-text leading-none">
+                            ÖZENAY
+                        </span>
+                        <span class="block text-[10px] sm:text-xs tracking-[0.24em] text-gold-300/90 uppercase mt-1 font-semibold">
+                            ORGANİZASYON
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Masaüstü Navigasyon -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-200">
+                    <a href="#hizmetlerimiz" class="hover:text-gold-300 transition-colors">Hizmetlerimiz</a>
+                    <a href="#konsept-menu" class="hover:text-gold-300 transition-colors">Konsept & Menü</a>
+                    <a href="#tekne-ozellikleri" class="hover:text-gold-300 transition-colors">Tekne Özellikleri</a>
+                    <a href="#bilet-teklif" class="hover:text-gold-300 transition-colors">Bilet & Teklif Al</a>
+                    <a href="#iletisim" class="hover:text-gold-300 transition-colors">İletişim</a>
+                </nav>
+
+                <!-- Sağ Hızlı WhatsApp & Mobil Menü Butonları -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <a href="https://wa.me/905511860484?text=Merhaba%20%C3%96zenay%20Organizasyon%2C%20Bo%C4%9Faz%20tekne%20organizasyonlar%C4%B1n%C4%B1z%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow-lg transition-all">
+                        <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                        <span class="hidden sm:inline">WhatsApp İletişim</span>
+                        <span class="sm:hidden">WhatsApp</span>
+                    </a>
+                    <button id="mobile-menu-toggle" aria-label="Menüyü Aç/Kapat"
+                        class="lg:hidden p-2.5 rounded-xl bg-navy-800 border border-gold-500/25 text-gold-300 hover:bg-navy-700 transition-colors">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobil Açılır Menü -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-b border-gold-500/20 px-4 pt-2 pb-5 space-y-1.5">
+            <a href="#hizmetlerimiz" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-300 font-medium">Hizmetlerimiz</a>
+            <a href="#konsept-menu" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-300 font-medium">Konsept & Menü</a>
+            <a href="#tekne-ozellikleri" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-300 font-medium">Tekne Özellikleri</a>
+            <a href="#bilet-teklif" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-300 font-medium">Bilet & Teklif Al</a>
+            <a href="#iletisim" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-300 font-medium">İletişim</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative hero-backdrop pt-12 pb-16 sm:pt-20 sm:pb-24 overflow-hidden">
+        <!-- Arka Plan Dekoratif Parıltılar -->
+        <div class="absolute -top-28 right-0 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Sol Ana İçerik -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/35 text-gold-300 text-xs sm:text-sm font-semibold mb-6">
+                        <i class="fa-solid fa-sparkles text-gold-400"></i>
+                        <span>İstanbul Boğazı’nda VIP Davet & Gala Deneyimi</span>
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.5rem] font-extrabold leading-tight text-white mb-5">
+                        Boğaz’ın Büyüsünde <br class="hidden sm:inline">
+                        <span class="gold-gradient-text">Unutulmaz Anlar</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                        Düğün, Nikah, Mezuniyet Balosu, Sünnet Şöleni ve Yılbaşı Galası organizasyonlarınızda yemekli gezi teknemizle hayallerinizi gerçeğe dönüştürüyoruz.
+                    </p>
+
+                    <!-- Öne Çıkan Rozetler -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-9 max-w-2xl mx-auto lg:mx-0">
+                        <div class="glass-panel rounded-2xl p-3.5 text-center">
+                            <i class="fa-solid fa-ship text-gold-400 text-lg mb-1.5"></i>
+                            <p class="text-xs font-semibold text-white">İstanbul Boğazı Turu</p>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5 text-center">
+                            <i class="fa-solid fa-utensils text-gold-400 text-lg mb-1.5"></i>
+                            <p class="text-xs font-semibold text-white">Zengin Gala Menüsü</p>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5 text-center">
+                            <i class="fa-solid fa-music text-gold-400 text-lg mb-1.5"></i>
+                            <p class="text-xs font-semibold text-white">Profesyonel DJ & Canlı Eğlence</p>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5 text-center">
+                            <i class="fa-solid fa-wand-magic-sparkles text-gold-400 text-lg mb-1.5"></i>
+                            <p class="text-xs font-semibold text-white">Özel Konsept Süsleme</p>
+                        </div>
+                    </div>
+
+                    <!-- CTA Butonları -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#bilet-teklif" class="w-full sm:w-auto gold-gradient-bg text-navy-950 font-extrabold text-base px-8 py-4 rounded-2xl shadow-xl shadow-gold-500/20 hover:brightness-110 transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-ticket"></i>
+                            <span>WhatsApp'tan Bilet / Teklif Al</span>
+                        </a>
+                        <a href="#hizmetlerimiz" class="w-full sm:w-auto bg-navy-800/90 hover:bg-navy-700 text-white border border-gold-500/35 font-semibold text-base px-8 py-4 rounded-2xl transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-compass text-gold-400"></i>
+                            <span>Organizasyonları İncele</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sağ Görsel Kart (Boğaz Gezi Teknesi & Kutlama Sahnesi) -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl p-2 bg-gradient-to-b from-gold-400/45 via-gold-500/15 to-transparent shadow-2xl">
+                        <div class="relative rounded-2xl overflow-hidden bg-navy-900 aspect-[4/4.5] flex flex-col justify-between p-6 sm:p-8 border border-gold-500/25">
+                            <!-- Boğaz Köprüsü, Havai Fişek & Gezi Teknesi İllüstratif SVG -->
+                            <div class="absolute inset-0 pointer-events-none">
+                                <svg viewBox="0 0 500 560" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+                                    <defs>
+                                        <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#060D1A"/>
+                                            <stop offset="55%" stop-color="#112240"/>
+                                            <stop offset="100%" stop-color="#1B345E"/>
+                                        </linearGradient>
+                                        <linearGradient id="bosphorusWater" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#0D1E3A"/>
+                                            <stop offset="100%" stop-color="#050B16"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="500" height="350" fill="url(#nightSky)"/>
+                                    <!-- Havai Fişek & Yıldız Parıltıları -->
+                                    <g stroke="#F3E5AB" stroke-width="1.2" opacity="0.65">
+                                        <line x1="100" y1="70" x2="100" y2="45"/><line x1="100" y1="70" x2="100" y2="95"/>
+                                        <line x1="100" y1="70" x2="75" y2="70"/><line x1="100" y1="70" x2="125" y2="70"/>
+                                        <line x1="100" y1="70" x2="82" y2="52"/><line x1="100" y1="70" x2="118" y2="88"/>
+                                        <line x1="395" y1="85" x2="395" y2="62"/><line x1="395" y1="85" x2="395" y2="108"/>
+                                        <line x1="395" y1="85" x2="372" y2="85"/><line x1="395" y1="85" x2="418" y2="85"/>
+                                    </g>
+                                    <!-- Boğaz Köprüsü -->
+                                    <path d="M0 290 Q130 215 250 290 Q370 215 500 290" stroke="#D4AF37" stroke-width="1.8" fill="none" opacity="0.5"/>
+                                    <line x1="125" y1="210" x2="125" y2="335" stroke="#D4AF37" stroke-width="3" opacity="0.45"/>
+                                    <line x1="375" y1="210" x2="375" y2="335" stroke="#D4AF37" stroke-width="3" opacity="0.45"/>
+                                    <!-- Deniz -->
+                                    <rect y="330" width="500" height="230" fill="url(#bosphorusWater)"/>
+                                    <ellipse cx="250" cy="395" rx="190" ry="3.5" fill="#D4AF37" opacity="0.28"/>
+                                    <ellipse cx="250" cy="430" rx="140" ry="2.5" fill="#F3E5AB" opacity="0.22"/>
+                                    <!-- Lüks Davet Teknesi -->
+                                    <g transform="translate(65, 250)">
+                                        <path d="M18 98 L352 98 L326 128 L44 128 Z" fill="#F8FAFC"/>
+                                        <path d="M34 115 L336 115 L326 128 L44 128 Z" fill="#D4AF37"/>
+                                        <rect x="62" y="62" width="242" height="36" rx="6" fill="#0A1428" stroke="#D4AF37" stroke-width="1.6"/>
+                                        <rect x="78" y="71" width="25" height="15" rx="3" fill="#F3E5AB"/>
+                                        <rect x="113" y="71" width="25" height="15" rx="3" fill="#F3E5AB"/>
+                                        <rect x="148" y="71" width="25" height="15" rx="3" fill="#F3E5AB"/>
+                                        <rect x="183" y="71" width="25" height="15" rx="3" fill="#F3E5AB"/>
+                                        <rect x="218" y="71" width="25" height="15" rx="3" fill="#F3E5AB"/>
+                                        <rect x="253" y="71" width="25" height="15" rx="3" fill="#F3E5AB"/>
+                                        <path d="M62 60 Q183 40 304 60" stroke="#F3E5AB" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+                                    </g>
+                                </svg>
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-navy-950/65"></div>
+                            </div>
+
+                            <!-- Üst Etiketler -->
+                            <div class="relative z-10 flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/45 text-gold-300 text-xs font-bold uppercase tracking-wider">
+                                    5 Farklı Konsept
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-navy-950/75 border border-white/10 text-slate-200 text-xs font-medium">
+                                    <i class="fa-solid fa-users text-gold-400 mr-1"></i> 50 – 400 Kişi Kapasite
+                                </span>
+                            </div>
+
+                            <!-- Alt Bilgi Kartı -->
+                            <div class="relative z-10 bg-navy-950/85 backdrop-blur-md rounded-2xl p-5 border border-gold-500/30">
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-white mb-1.5">
+                                    Her Özel Gününüz İçin Tekne Galası
+                                </h3>
+                                <p class="text-xs sm:text-sm text-slate-300 mb-4">
+                                    Mezuniyet ve Yılbaşı için online biletinizi hemen alın; Düğün, Nikah ve Sünnet organizasyonlarınız için saniyeler içinde özel teklif oluşturun.
+                                </p>
+                                <div class="flex flex-wrap gap-1.5">
+                                    <span class="text-[11px] px-2.5 py-1 rounded-lg bg-navy-800 text-gold-300 border border-gold-500/20">Mezuniyet</span>
+                                    <span class="text-[11px] px-2.5 py-1 rounded-lg bg-navy-800 text-gold-300 border border-gold-500/20">Düğün & Nikah</span>
+                                    <span class="text-[11px] px-2.5 py-1 rounded-lg bg-navy-800 text-gold-300 border border-gold-500/20">Sünnet</span>
+                                    <span class="text-[11px] px-2.5 py-1 rounded-lg bg-navy-800 text-gold-300 border border-gold-500/20">Yılbaşı</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. HİZMETLERİMİZ / ORGANİZASYONLARIMIZ -->
+    <section id="hizmetlerimiz" class="py-16 sm:py-24 bg-navy-900/60 border-y border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-[0.22em] block mb-2">
+                    Özel Konsept & Kusursuz Planlama
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">
+                    Organizasyonlarımız
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Hayatınızın en değerli dönüm noktalarını İstanbul Boğazı’nın eşsiz manzarasında, konseptinize özel süsleme ve zengin ikramlarla taçlandırıyoruz.
+                </p>
+            </div>
+
+            <!-- 5 Organizasyon Kartı -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- a) Mezuniyet Balosu & After Party -->
+                <div class="glass-panel rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:border-gold-400/60 transition-all group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl gold-gradient-bg flex items-center justify-center text-navy-950 text-xl shadow-md group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-gold-500/15 text-gold-300 border border-gold-500/30">
+                                Biletli / Sınıf Paketi
+                            </span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-2.5">Mezuniyet Balosu & After Party</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Lise ve üniversitelere özel yemekli tekne turu, DJ performansı, halay ve oyun havaları, Boğaz Köprüsü altında kep atma töreni ve profesyonel fotoğraf/video çekimi.
+                        </p>
+                    </div>
+                    <button type="button" onclick="chooseEventFromCard('mezuniyet')"
+                        class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/35 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                        <span>Bu Organizasyonu Seç</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- b) Düğün & Nikah Organizasyonu -->
+                <div class="glass-panel rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:border-gold-400/60 transition-all group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl gold-gradient-bg flex items-center justify-center text-navy-950 text-xl shadow-md group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-rings-wedding"></i>
+                                <!-- Fallback icon if pro icon isn't loaded -->
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-gold-500/15 text-gold-300 border border-gold-500/30">
+                                Özel Tekne Galası
+                            </span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-2.5">Düğün & Nikah Organizasyonu</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Boğaz’da gün batımı nikahı, kırmızı halı ve gelin yolu süslemesi, şık şamdanlı masa düzeni, pasta seremonisi ve orkestra eşliğinde yemekli düğün galası.
+                        </p>
+                    </div>
+                    <button type="button" onclick="chooseEventFromCard('dugun')"
+                        class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/35 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                        <span>Bu Organizasyonu Seç</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- c) Sünnet Düğünü & Şöleni -->
+                <div class="glass-panel rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:border-gold-400/60 transition-all group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl gold-gradient-bg flex items-center justify-center text-navy-950 text-xl shadow-md group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-crown"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-gold-500/15 text-gold-300 border border-gold-500/30">
+                                Aile & Çocuk Konsepti
+                            </span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-2.5">Sünnet Düğünü & Şöleni</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Sünnet tahtı ve yeniçeri merasim konsepti, çocuklar için palyaço ve animasyon ekibi, ailelere özel zengin yemekli gala menüsü ve keyifli Boğaz gezisi.
+                        </p>
+                    </div>
+                    <button type="button" onclick="chooseEventFromCard('sunnet')"
+                        class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/35 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                        <span>Bu Organizasyonu Seç</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- d) Yılbaşı Özel Galası -->
+                <div class="glass-panel rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:border-gold-400/60 transition-all group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl gold-gradient-bg flex items-center justify-center text-navy-950 text-xl shadow-md group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-champagne-glasses"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-gold-500/15 text-gold-300 border border-gold-500/30">
+                                Biletli Gala Gecesi
+                            </span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-2.5">Yılbaşı Özel Galası</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Boğaz’da havai fişek gösterileri eşliğinde yeni yıla merhaba deyin! Yılbaşı özel gala menüsü, limitsiz eğlence, canlı DJ performansı ve sürpriz hediye çekilişleri.
+                        </p>
+                    </div>
+                    <button type="button" onclick="chooseEventFromCard('yilbasi')"
+                        class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/35 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                        <span>Bu Organizasyonu Seç</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- e) Kurumsal & Özel Davetler -->
+                <div class="glass-panel rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:border-gold-400/60 transition-all group md:col-span-2 lg:col-span-2">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                        <div class="max-w-xl">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-12 h-12 rounded-2xl gold-gradient-bg flex items-center justify-center text-navy-950 text-xl shadow-md group-hover:scale-110 transition-transform shrink-0">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                </div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-gold-500/15 text-gold-300 border border-gold-500/30">
+                                    Kurumsal & Özel Kiralama
+                                </span>
+                            </div>
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mb-2.5">Kurumsal & Özel Davetler</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed">
+                                Şirket motivasyon yemekleri, Ramazan iftar davetleri, doğum günü kutlamaları, evlilik teklifi ve grubunuza özel saatlik/akşamlık VIP tekne kiralama seçenekleri.
+                            </p>
+                        </div>
+                        <div class="shrink-0">
+                            <button type="button" onclick="chooseEventFromCard('ozel')"
+                                class="w-full lg:w-auto py-3.5 px-6 rounded-xl bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/35 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                <span>Bu Organizasyonu Seç</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. GALA MENÜSÜ & EĞLENCE AKIŞI (SEKMELİ YAPI) -->
+    <section id="konsept-menu" class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-[0.22em] block mb-2">
+                    Lezzet & Eğlence Standartlarımız
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">
+                    Gala Menüsü & Eğlence Akışı
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Usta şeflerimizin hazırladığı taze gala menülerini ve gece boyu süren sahne akışımızı inceleyin.
+                </p>
+            </div>
+
+            <!-- Sekme Butonları -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-8" role="tablist">
+                <button type="button" data-tab="tab-gala" class="menu-tab-btn px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold gold-gradient-bg text-navy-950 shadow-lg transition-all">
+                    <i class="fa-solid fa-utensils mr-1.5"></i> Gala Yemek Menüsü
+                </button>
+                <button type="button" data-tab="tab-kokteyl" class="menu-tab-btn px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-navy-800 text-slate-200 border border-gold-500/25 hover:border-gold-400/50 transition-all">
+                    <i class="fa-solid fa-martini-glass-citrus mr-1.5 text-gold-400"></i> Kokteyl & İkram Menüsü
+                </button>
+                <button type="button" data-tab="tab-eglence" class="menu-tab-btn px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-navy-800 text-slate-200 border border-gold-500/25 hover:border-gold-400/50 transition-all">
+                    <i class="fa-solid fa-music mr-1.5 text-gold-400"></i> Eğlence & Sahne Akışı
+                </button>
+            </div>
+
+            <!-- Sekme 1: Gala Yemek Menüsü -->
+            <div id="tab-gala" class="menu-tab-content glass-panel rounded-3xl p-6 sm:p-10 border border-gold-500/30">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-navy-950/70 rounded-2xl p-5 border border-gold-500/15">
+                        <span class="text-xs font-bold text-gold-400 uppercase tracking-wider">1. Aşama</span>
+                        <h3 class="text-lg font-bold text-white mt-1 mb-2">Hoşgeldiniz Kokteyli</h3>
+                        <p class="text-sm text-slate-300">Karşılama kokteylleri, cips, kuruyemiş ve krudite ikramları ile teknede sıcak karşılama.</p>
+                    </div>
+                    <div class="bg-navy-950/70 rounded-2xl p-5 border border-gold-500/15">
+                        <span class="text-xs font-bold text-gold-400 uppercase tracking-wider">2. Aşama</span>
+                        <h3 class="text-lg font-bold text-white mt-1 mb-2">Zengin Soğuk Mezeler (8 Çeşit)</h3>
+                        <p class="text-sm text-slate-300">Yaprak sarma, haydari, Amerikan salatası, şakşuka, acılı ezme, humus, beyaz peynir ve domates/salatalık söğüş.</p>
+                    </div>
+                    <div class="bg-navy-950/70 rounded-2xl p-5 border border-gold-500/15">
+                        <span class="text-xs font-bold text-gold-400 uppercase tracking-wider">3. Aşama</span>
+                        <h3 class="text-lg font-bold text-white mt-1 mb-2">Mevsim Salatası</h3>
+                        <p class="text-sm text-slate-300">Akdeniz yeşillikleri, cherry domates, mısır ve özel nar ekşili zeytinyağı sosu ile taze salata.</p>
+                    </div>
+                    <div class="bg-navy-950/70 rounded-2xl p-5 border border-gold-500/15">
+                        <span class="text-xs font-bold text-gold-400 uppercase tracking-wider">4. Aşama</span>
+                        <h3 class="text-lg font-bold text-white mt-1 mb-2">Ara Sıcak</h3>
+                        <p class="text-sm text-slate-300">Çıtır paçanga böreği veya özel baharatlı içli köfte servisi.</p>
+                    </div>
+                    <div class="bg-navy-950/70 rounded-2xl p-5 border border-gold-500/15">
+                        <span class="text-xs font-bold text-gold-400 uppercase tracking-wider">5. Aşama</span>
+                        <h3 class="text-lg font-bold text-white mt-1 mb-2">Seçmeli Ana Yemek</h3>
+                        <p class="text-sm text-slate-300">Izgara Köfte & Tavuk Pirzola karışık tabak veya taze Levrek Izgara (pilav, patates püresi ve köz biber eşliğinde).</p>
+                    </div>
+                    <div class="bg-navy-950/70 rounded-2xl p-5 border border-gold-500/15">
+                        <span class="text-xs font-bold text-gold-400 uppercase tracking-wider">6. Aşama</span>
+                        <h3 class="text-lg font-bold text-white mt-1 mb-2">Meyve, Tatlı & Sınırsız İçecek</h3>
+                        <p class="text-sm text-slate-300">Mevsim meyveleri tabağı, organizasyona özel kutlama pastası ve gece boyunca sınırsız soft içecekler.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 2: Kokteyl & İkram Menüsü -->
+            <div id="tab-kokteyl" class="menu-tab-content hidden glass-panel rounded-3xl p-6 sm:p-10 border border-gold-500/30">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-navy-950/70 rounded-2xl p-6 border border-gold-500/15">
+                        <h3 class="text-lg font-bold text-gold-300 mb-3"><i class="fa-solid fa-cookie-bite mr-2"></i>Soğuk & Tuzlu Kanepeler</h3>
+                        <ul class="space-y-2 text-sm text-slate-300">
+                            <li>• Somon füme ve labne peynirli kıtır kanepeler</li>
+                            <li>• Çeri domates ve mozzarella şişleri</li>
+                            <li>• Zeytin ezmeli ve köz biberli mini tartöletler</li>
+                            <li>• Kuruyemiş, cips ve taze sebze kruditeleri</li>
+                        </ul>
+                    </div>
+                    <div class="bg-navy-950/70 rounded-2xl p-6 border border-gold-500/15">
+                        <h3 class="text-lg font-bold text-gold-300 mb-3"><i class="fa-solid fa-fire mr-2"></i>Sıcak Atıştırmalıklar & Tatlılar</h3>
+                        <ul class="space-y-2 text-sm text-slate-300">
+                            <li>• Mini sigara böreği ve sosis kokteyl şişleri</li>
+                            <li>• Özel soslu çıtır tavuk parçaları</li>
+                            <li>• Meyveli mini ekler ve petifür çeşitleri</li>
+                            <li>• Sınırsız soft içecek, çay ve kahve servisi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 3: Eğlence & Sahne Akışı -->
+            <div id="tab-eglence" class="menu-tab-content hidden glass-panel rounded-3xl p-6 sm:p-10 border border-gold-500/30">
+                <div class="space-y-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3 bg-navy-950/70 rounded-2xl p-4 border border-gold-500/15">
+                        <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 font-mono font-bold text-xs w-fit">19:30 - 20:00</span>
+                        <div>
+                            <h4 class="font-bold text-white text-sm sm:text-base">Karşılama Müziği & Tekne Hareketi</h4>
+                            <p class="text-xs sm:text-sm text-slate-300">Kırmızı halıda karşılama, hoşgeldiniz kokteyli eşliğinde Boğaz turu başlangıcı.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3 bg-navy-950/70 rounded-2xl p-4 border border-gold-500/15">
+                        <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 font-mono font-bold text-xs w-fit">20:00 - 21:30</span>
+                        <div>
+                            <h4 class="font-bold text-white text-sm sm:text-base">Gala Yemeği Servisi & Boğaz Köprüsü Geçişi</h4>
+                            <p class="text-xs sm:text-sm text-slate-300">Hafif yemek müzikleri eşliğinde ana yemek servisi ve Boğaz manzarasında fotoğraf çekimleri.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3 bg-navy-950/70 rounded-2xl p-4 border border-gold-500/15">
+                        <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 font-mono font-bold text-xs w-fit">21:30 - 22:15</span>
+                        <div>
+                            <h4 class="font-bold text-white text-sm sm:text-base">Pasta Seremonisi & Özel Gösteriler</h4>
+                            <p class="text-xs sm:text-sm text-slate-300">Mezuniyet kep atma töreni, düğün/nikah dansı, sünnet taht merasimi veya yılbaşı geri sayım şovu.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3 bg-navy-950/70 rounded-2xl p-4 border border-gold-500/15">
+                        <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 font-mono font-bold text-xs w-fit">22:15 - 00:00</span>
+                        <div>
+                            <h4 class="font-bold text-white text-sm sm:text-base">Profesyonel DJ Performansı, Halay & Oyun Havaları</h4>
+                            <p class="text-xs sm:text-sm text-slate-300">Özel ışık ve ses sistemi eşliğinde pop, club hitleri, halay ve oyun havaları ile zirve eğlence!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEKNE ÖZELLİKLERİ ŞERİDİ -->
+    <section id="tekne-ozellikleri" class="py-12 bg-navy-900/80 border-y border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="p-4">
+                    <i class="fa-solid fa-maximize text-gold-400 text-2xl mb-2"></i>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Açılır-Kapanır Teras</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Her hava koşuluna uygun panoramik cam salon ve üst güverte</p>
+                </div>
+                <div class="p-4">
+                    <i class="fa-solid fa-volume-high text-gold-400 text-2xl mb-2"></i>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Pro Ses & Işık Sistemi</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Konser kalitesinde akustik, robot ışıklar ve sahne altyapısı</p>
+                </div>
+                <div class="p-4">
+                    <i class="fa-solid fa-shield-halved text-gold-400 text-2xl mb-2"></i>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Tam Güvenlik & Sigorta</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Deneyimli kaptan kadrosu, güvenlik ekibi ve tam yolcu sigortası</p>
+                </div>
+                <div class="p-4">
+                    <i class="fa-solid fa-camera-retro text-gold-400 text-2xl mb-2"></i>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Fotoğraf & Drone</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Boğaz Köprüsü altında profesyonel çekim imkanı</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. İNTERAKTİF BİLET SATIŞ & ORGANİZASYON TEKLİF SİSTEMİ -->
+    <section id="bilet-teklif" class="py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-[0.22em] block mb-2">
+                    Anında Hesapla & Rezervasyon Oluştur
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">
+                    Bilet Satış & Organizasyon Teklif Sistemi
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Etkinlik türünü seçin; bireysel/grup biletinizi anında hesaplayın veya özel organizasyonunuz için saniyeler içinde dijital teklif kartı oluşturun.
+                </p>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-gold-500/35 shadow-2xl">
+                
+                <!-- Etkinlik Türü Seçici Butonlar -->
+                <div class="mb-8">
+                    <label class="block text-xs font-bold text-gold-300 uppercase tracking-wider mb-3">
+                        1. Organizasyon / Etkinlik Türünü Seçin
+                    </label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5" id="event-selector-grid">
+                        <button type="button" data-event="mezuniyet" class="event-type-btn px-4 py-3.5 rounded-2xl text-left border-2 border-gold-400 bg-navy-800 text-white font-bold text-xs sm:text-sm flex items-center justify-between transition-all">
+                            <span><i class="fa-solid fa-graduation-cap text-gold-400 mr-2"></i>Mezuniyet Balosu (Bilet)</span>
+                            <i class="fa-solid fa-circle-check text-gold-400"></i>
+                        </button>
+                        <button type="button" data-event="yilbasi" class="event-type-btn px-4 py-3.5 rounded-2xl text-left border-2 border-white/10 bg-navy-900/70 hover:border-gold-500/40 text-slate-300 font-semibold text-xs sm:text-sm flex items-center justify-between transition-all">
+                            <span><i class="fa-solid fa-champagne-glasses text-gold-400 mr-2"></i>Yılbaşı Galası (Bilet)</span>
+                            <i class="fa-regular fa-circle text-slate-500"></i>
+                        </button>
+                        <button type="button" data-event="dugun" class="event-type-btn px-4 py-3.5 rounded-2xl text-left border-2 border-white/10 bg-navy-900/70 hover:border-gold-500/40 text-slate-300 font-semibold text-xs sm:text-sm flex items-center justify-between transition-all">
+                            <span><i class="fa-solid fa-heart text-gold-400 mr-2"></i>Düğün / Nikah (Organizasyon)</span>
+                            <i class="fa-regular fa-circle text-slate-500"></i>
+                        </button>
+                        <button type="button" data-event="sunnet" class="event-type-btn px-4 py-3.5 rounded-2xl text-left border-2 border-white/10 bg-navy-900/70 hover:border-gold-500/40 text-slate-300 font-semibold text-xs sm:text-sm flex items-center justify-between transition-all">
+                            <span><i class="fa-solid fa-crown text-gold-400 mr-2"></i>Sünnet Düğünü (Organizasyon)</span>
+                            <i class="fa-regular fa-circle text-slate-500"></i>
+                        </button>
+                        <button type="button" data-event="ozel" class="event-type-btn sm:col-span-2 lg:col-span-2 px-4 py-3.5 rounded-2xl text-left border-2 border-white/10 bg-navy-900/70 hover:border-gold-500/40 text-slate-300 font-semibold text-xs sm:text-sm flex items-center justify-between transition-all">
+                            <span><i class="fa-solid fa-ship text-gold-400 mr-2"></i>Özel Tekne Kiralama & Kurumsal Davet</span>
+                            <i class="fa-regular fa-circle text-slate-500"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dinamik Form Başlangıcı -->
+                <form id="reservation-form" class="space-y-6" novalidate>
+                    
+                    <!-- Ortak Kişisel Bilgiler -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div>
+                            <label for="full-name" class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2">
+                                Ad Soyad *
+                            </label>
+                            <input type="text" id="full-name" required placeholder="Adınız ve Soyadınız"
+                                class="w-full px-4 py-3.5 rounded-xl bg-navy-950/90 border border-gold-500/25 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 text-base sm:text-sm">
+                        </div>
+                        <div>
+                            <label for="phone-number" class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2">
+                                Telefon Numarası *
+                            </label>
+                            <input type="tel" id="phone-number" required placeholder="05XX XXX XX XX"
+                                class="w-full px-4 py-3.5 rounded-xl bg-navy-950/90 border border-gold-500/25 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 text-base sm:text-sm">
+                        </div>
+                        <div>
+                            <label for="event-date" class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2">
+                                Tarih Tercihi *
+                            </label>
+                            <input type="date" id="event-date" required
+                                class="w-full px-4 py-3.5 rounded-xl bg-navy-950/90 border border-gold-500/25 text-white focus:outline-none focus:border-gold-400 text-base sm:text-sm">
+                        </div>
+                    </div>
+
+                    <!-- A) BİLETLİ ETKİNLİK ALANLARI (Mezuniyet & Yılbaşı) -->
+                    <div id="ticketed-fields" class="space-y-6">
+                        <!-- Okul / Kurum Adı (Özellikle Mezuniyet için) -->
+                        <div id="school-field-wrapper">
+                            <label for="institution-name" class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2">
+                                Okul / Sınıf veya Kurum Adı *
+                            </label>
+                            <input type="text" id="institution-name" placeholder="Örn: Vefa Poyraz Anadolu Lisesi - 12/A"
+                                class="w-full px-4 py-3.5 rounded-xl bg-navy-950/90 border border-gold-500/25 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 text-sm">
+                        </div>
+
+                        <!-- Paket Seçimi Kartları -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2.5">
+                                Paket Seçimi
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div id="card-pkg-std" onclick="setTicketPackage('std')" class="cursor-pointer rounded-2xl p-4 bg-navy-800 border-2 border-gold-400 transition-all">
+                                    <div class="flex items-center justify-between mb-1">
+                                        <span class="font-bold text-white text-sm sm:text-base">Standart Yemekli Paket</span>
+                                        <span id="pkg-std-price-label" class="font-extrabold text-gold-400 text-lg">3.500 ₺</span>
+                                    </div>
+                                    <p class="text-xs text-slate-300">Boğaz turu, zengin gala menüsü, sınırsız soft içecek ve DJ eğlencesi dahil.</p>
+                                </div>
+
+                                <div id="card-pkg-vip" onclick="setTicketPackage('vip')" class="cursor-pointer rounded-2xl p-4 bg-navy-950/70 border-2 border-white/10 hover:border-gold-500/40 transition-all">
+                                    <div class="flex items-center justify-between mb-1">
+                                        <span class="font-bold text-white text-sm sm:text-base">VIP Gala & Fotoğraf Paketi</span>
+                                        <span id="pkg-vip-price-label" class="font-extrabold text-gold-400 text-lg">4.250 ₺</span>
+                                    </div>
+                                    <p class="text-xs text-slate-300">Ön sıra Boğaz manzaralı VIP masa, özel sunumlar ve profesyonel fotoğraf/video albümü.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Kişi/Bilet Sayısı & Ana Yemek Tercihi -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-navy-950/90 rounded-2xl p-4 border border-gold-500/25 flex items-center justify-between">
+                                <div>
+                                    <span class="block text-xs font-bold text-gold-300 uppercase">Kişi / Bilet Sayısı</span>
+                                    <span class="text-[11px] text-slate-400">Grup katılımı için artırabilirsiniz</span>
+                                </div>
+                                <div class="flex items-center gap-2.5">
+                                    <button type="button" id="btn-qty-dec" aria-label="Azalt"
+                                        class="w-10 h-10 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-500/30 text-gold-400 flex items-center justify-center">
+                                        <i class="fa-solid fa-minus text-xs"></i>
+                                    </button>
+                                    <span id="ticket-count-display" class="w-10 text-center text-lg font-extrabold text-white">1</span>
+                                    <button type="button" id="btn-qty-inc" aria-label="Artır"
+                                        class="w-10 h-10 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-500/30 text-gold-400 flex items-center justify-center">
+                                        <i class="fa-solid fa-plus text-xs"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="main-dish" class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2">
+                                    Ana Yemek Tercihi
+                                </label>
+                                <select id="main-dish"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-navy-950/90 border border-gold-500/25 text-white focus:outline-none focus:border-gold-400 text-sm">
+                                    <option value="Et / Tavuk Karışık">Et / Tavuk Karışık Izgara</option>
+                                    <option value="Balık (Levrek Izgara)">Balık (Taze Levrek Izgara)</option>
+                                    <option value="Vejetaryen Menü">Vejetaryen Özel Menü</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Gerçek Zamanlı Tutar Özeti -->
+                        <div class="rounded-2xl p-5 bg-gradient-to-r from-navy-800 to-navy-900 border border-gold-500/35 flex items-center justify-between">
+                            <div>
+                                <span id="ticket-calc-title" class="block text-sm font-bold text-white">Standart Yemekli Paket</span>
+                                <span id="ticket-calc-sub" class="text-xs text-slate-300">1 Kişi x 3.500 ₺</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="block text-[11px] text-gold-300 uppercase font-semibold">Toplam Tutar</span>
+                                <span id="ticket-total-try" class="text-2xl sm:text-3xl font-extrabold gold-gradient-text">3.500 ₺</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- B) ÖZEL ORGANİZASYON ALANLARI (Düğün, Nikah, Sünnet, Özel Kiralama) -->
+                    <div id="private-org-fields" class="hidden space-y-6">
+                        <!-- Tahmini Davetli Sayısı Slider -->
+                        <div class="bg-navy-950/90 rounded-2xl p-5 border border-gold-500/25">
+                            <div class="flex items-center justify-between mb-3">
+                                <label for="guest-slider" class="text-xs font-bold text-gold-300 uppercase tracking-wider">
+                                    Tahmini Davetli Sayısı
+                                </label>
+                                <span id="guest-count-badge" class="px-3 py-1 rounded-full gold-gradient-bg text-navy-950 font-extrabold text-sm">
+                                    150 Kişi
+                                </span>
+                            </div>
+                            <input type="range" id="guest-slider" min="50" max="400" step="10" value="150" class="w-full gold-slider">
+                            <div class="flex justify-between text-[11px] text-slate-400 mt-2">
+                                <span>50 Kişi</span>
+                                <span>200 Kişi</span>
+                                <span>400 Kişi</span>
+                            </div>
+                        </div>
+
+                        <!-- Yemek Düzeni Seçimi -->
+                        <div>
+                            <label for="catering-style" class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2">
+                                Yemek & İkram Düzeni
+                            </label>
+                            <select id="catering-style"
+                                class="w-full px-4 py-3.5 rounded-xl bg-navy-950/90 border border-gold-500/25 text-white focus:outline-none focus:border-gold-400 text-sm">
+                                <option value="Yemekli Gala">Yemekli Gala Düzeni (Tam Menü)</option>
+                                <option value="Kokteyl Düzeni">Kokteyl Düzeni (Zengin Kanape & İkram)</option>
+                                <option value="Sadece Tekne Kiralama">Sadece VIP Tekne Kiralama</option>
+                            </select>
+                        </div>
+
+                        <!-- Ek Hizmetler Checkboxes -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-300 uppercase tracking-wider mb-2.5">
+                                Ek Hizmetler (İsteğe Bağlı)
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl bg-navy-950/90 border border-gold-500/20 hover:border-gold-400/50 transition-colors">
+                                    <input type="checkbox" value="Fotoğraf & Drone Çekimi" class="extra-service-cb w-4 h-4 accent-amber-400">
+                                    <span class="text-xs sm:text-sm text-slate-200 font-medium">Fotoğraf & Drone Çekimi</span>
+                                </label>
+                                <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl bg-navy-950/90 border border-gold-500/20 hover:border-gold-400/50 transition-colors">
+                                    <input type="checkbox" value="Canlı Müzik / Orkestra" class="extra-service-cb w-4 h-4 accent-amber-400">
+                                    <span class="text-xs sm:text-sm text-slate-200 font-medium">Canlı Müzik / Orkestra</span>
+                                </label>
+                                <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl bg-navy-950/90 border border-gold-500/20 hover:border-gold-400/50 transition-colors">
+                                    <input type="checkbox" value="Özel Masa Süsleme & Karşılama" class="extra-service-cb w-4 h-4 accent-amber-400">
+                                    <span class="text-xs sm:text-sm text-slate-200 font-medium">Özel Masa Süsleme & Karşılama</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Tahmini Paket Özeti -->
+                        <div class="rounded-2xl p-5 bg-gradient-to-r from-navy-800 to-navy-900 border border-gold-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <span id="org-summary-title" class="block text-sm font-bold text-white">Düğün / Nikah Organizasyonu • 150 Davetli</span>
+                                <span id="org-summary-sub" class="text-xs text-slate-300">Yemekli Gala Düzeni • Özel Tekne Tahsisi</span>
+                            </div>
+                            <div class="sm:text-right">
+                                <span class="block text-[11px] text-gold-300 uppercase font-semibold">Tahmini Paket Tutarı</span>
+                                <span id="org-estimated-price" class="text-xl sm:text-2xl font-extrabold gold-gradient-text">157.500 ₺</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hata Mesajı Kutusu -->
+                    <div id="validation-banner" class="hidden rounded-xl bg-red-500/15 border border-red-400/45 px-4 py-3 text-xs sm:text-sm text-red-200 flex items-center gap-2.5">
+                        <i class="fa-solid fa-circle-exclamation text-red-400"></i>
+                        <span id="validation-text">Lütfen zorunlu alanları doldurun.</span>
+                    </div>
+
+                    <!-- Ana Gönder Butonu -->
+                    <button type="submit"
+                        class="w-full gold-gradient-bg text-navy-950 font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-xl shadow-gold-500/20 hover:brightness-110 transition-all flex items-center justify-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>WhatsApp Bilet / Teklif Kartı Oluştur</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SIKÇA SORULAN SORULAR & İLETİŞİM FOOTER -->
+    <section id="sss" class="py-16 sm:py-24 bg-navy-900/60 border-t border-gold-500/20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-[0.22em] block mb-2">
+                    Merak Edilenler
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+                    Sıkça Sorulan Sorular
+                </h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Soru 1 -->
+                <div class="glass-panel rounded-2xl overflow-hidden">
+                    <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+                        <span>Kalkış iskeleleri nereden?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="accordion-panel hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+                        Organizasyonunuzun konumuna ve misafirlerinizin ulaşım kolaylığına göre Avrupa Yakası’nda <strong>Eminönü, Kabataş ve Beşiktaş</strong>; Anadolu Yakası’nda ise <strong>Üsküdar ve Kadıköy</strong> iskelelerinden kalkış ve dönüş yapıyoruz.
+                    </div>
+                </div>
+
+                <!-- Soru 2 -->
+                <div class="glass-panel rounded-2xl overflow-hidden">
+                    <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+                        <span>Okul gruplarına özel indirim var mı?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="accordion-panel hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+                        Evet! Lise ve üniversite mezuniyetlerinde 20 kişi ve üzeri sınıf katılımlarında özel grup indirimi uyguluyor, sınıf/okul temsilcilerine ücretsiz bilet ve özel loca avantajı sağlıyoruz.
+                    </div>
+                </div>
+
+                <!-- Soru 3 -->
+                <div class="glass-panel rounded-2xl overflow-hidden">
+                    <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+                        <span>Dışarıdan fotoğrafçı veya ekip getirebilir miyiz?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="accordion-panel hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+                        Elbette! Kendi anlaşmalı fotoğrafçınızı, video ekibinizi veya özel sahne sanatçınızı teknemize davet edebilirsiniz. Ayrıca dilerseniz Özenay Organizasyon bünyesindeki profesyonel fotoğraf & drone ekibimizden de yararlanabilirsiniz.
+                    </div>
+                </div>
+
+                <!-- Soru 4 -->
+                <div class="glass-panel rounded-2xl overflow-hidden">
+                    <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+                        <span>Hava muhalefeti durumunda ne oluyor?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="accordion-panel hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+                        Teknelerimiz açılır-kapanır panoramik cam salon ve iklimlendirme sistemine sahiptir; yağmurlu veya rüzgarlı havalarda davetiniz kesintisiz ve konforlu şekilde devam eder. Sahil Güvenlik tarafından sefer yasağı ilan edilen olağanüstü hava koşullarında ise organizasyonunuz ücretsiz olarak dilediğiniz ileri bir tarihe ertelenir.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / İLETİŞİM -->
+    <footer id="iletisim" class="bg-navy-950 border-t border-gold-500/25 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Marka Açıklaması -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl gold-gradient-bg flex items-center justify-center text-navy-950">
+                            <i class="fa-solid fa-anchor text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="block font-serif text-lg font-extrabold gold-gradient-text leading-none">ÖZENAY</span>
+                            <span class="block text-[10px] tracking-[0.24em] text-gold-300 uppercase mt-1 font-semibold">ORGANİZASYON</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        İstanbul Boğazı’nda Düğün, Nikah, Mezuniyet Balosu, Sünnet Şöleni ve Yılbaşı Galası organizasyonlarında yemekli VIP gezi teknemizle hizmetinizdeyiz.
+                    </p>
+                </div>
+
+                <!-- Kalkış İskeleleri -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">İstanbul Boğazı Kalkış İskeleleri</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><i class="fa-solid fa-location-dot text-gold-400 mr-2"></i>Eminönü İskelesi</li>
+                        <li><i class="fa-solid fa-location-dot text-gold-400 mr-2"></i>Kabataş İskelesi</li>
+                        <li><i class="fa-solid fa-location-dot text-gold-400 mr-2"></i>Beşiktaş İskelesi</li>
+                        <li><i class="fa-solid fa-location-dot text-gold-400 mr-2"></i>Üsküdar İskelesi</li>
+                    </ul>
+                </div>
+
+                <!-- İletişim & Sosyal Medya -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Bize Ulaşın</h4>
+                    <div class="space-y-2.5 text-sm text-slate-300 mb-5">
+                        <p><i class="fa-solid fa-phone text-gold-400 mr-2"></i> <a href="tel:+905511860484" class="hover:text-gold-300 transition-colors">+90 (551) 186 04 84</a></p>
+                        <p><i class="fa-brands fa-instagram text-gold-400 mr-2"></i> @ozenayorganizasyon</p>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://wa.me/905511860484?text=Merhaba%20%C3%96zenay%20Organizasyon%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-colors">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>WhatsApp Destek</span>
+                        </a>
+                        <a href="https://instagram.com/ozenayorganizasyon" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-500/30 text-gold-300 text-xs font-bold transition-colors">
+                            <i class="fa-brands fa-instagram text-base"></i>
+                            <span>@ozenayorganizasyon</span>
+                        </a>
+                        <button type="button" id="share-site-btn"
+                            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl gold-gradient-bg text-navy-950 text-xs font-extrabold transition-all hover:brightness-110">
+                            <i class="fa-solid fa-link"></i>
+                            <span id="share-btn-label">Site Bağlantısını Paylaş</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+                <p>© 2026 Özenay Organizasyon. Tüm hakları saklıdır.</p>
+                <p>İstanbul Boğazı VIP Davet & Etkinlik Yönetimi</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- DİJİTAL BİLET / TEKLİF KARTI MODALI -->
+    <div id="result-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+        <div class="relative w-full max-w-lg rounded-3xl bg-navy-900 border border-gold-400/50 shadow-2xl overflow-hidden text-slate-100">
+            <!-- Üst Başlık -->
+            <div class="bg-navy-950/90 px-6 py-4 border-b border-gold-500/25 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-lg gold-gradient-bg text-navy-950 flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-ticket"></i>
+                    </span>
+                    <div>
+                        <p id="modal-card-heading" class="text-xs font-extrabold tracking-widest uppercase text-gold-400">
+                            DİJİTAL GALA BİLETİ
+                        </p>
+                        <p id="modal-event-label" class="text-sm font-bold text-white">Mezuniyet Balosu (Bilet)</p>
+                    </div>
+                </div>
+                <button type="button" id="modal-close-btn" aria-label="Pencereyi Kapat"
+                    class="w-9 h-9 rounded-xl bg-navy-800 hover:bg-navy-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Bilet / Teklif Detayları -->
+            <div class="p-6 space-y-4">
+                <div class="flex items-center justify-between bg-navy-950/75 rounded-2xl p-4 border border-gold-500/20">
+                    <div>
+                        <span class="block text-[11px] uppercase tracking-wider text-slate-400">Kayıt Kodu</span>
+                        <span id="modal-res-code" class="font-mono text-base sm:text-lg font-extrabold text-gold-300">OZN-2026-0000</span>
+                    </div>
+                    <div class="text-right">
+                        <span class="block text-[11px] uppercase tracking-wider text-slate-400">Tarih</span>
+                        <span id="modal-event-date" class="text-sm font-bold text-white">-</span>
+                    </div>
+                </div>
+
+                <div class="ticket-divider border-t border-dashed border-gold-500/35 my-2"></div>
+
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between gap-4">
+                        <span class="text-slate-400">Ad Soyad</span>
+                        <span id="modal-guest-name" class="font-semibold text-white text-right">-</span>
+                    </div>
+                    <div class="flex justify-between gap-4">
+                        <span id="modal-detail-1-label" class="text-slate-400">Paket Detayı</span>
+                        <span id="modal-detail-1-val" class="font-semibold text-slate-200 text-right">-</span>
+                    </div>
+                    <div class="flex justify-between gap-4">
+                        <span id="modal-detail-2-label" class="text-slate-400">İletişim</span>
+                        <span id="modal-detail-2-val" class="font-semibold text-slate-200 text-right">-</span>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-navy-800 to-navy-950 rounded-2xl p-4 border border-gold-500/35 flex items-center justify-between">
+                    <span id="modal-count-label" class="text-xs font-bold uppercase tracking-wider text-gold-300">1 Kişi / Bilet</span>
+                    <span id="modal-total-amount" class="text-xl sm:text-2xl font-extrabold gold-gradient-text">3.500 ₺</span>
+                </div>
+
+                <!-- Aksiyon Butonları -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                    <button type="button" id="modal-copy-btn"
+                        class="w-full py-3.5 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-500/35 text-gold-300 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                        <i class="fa-regular fa-copy"></i>
+                        <span id="copy-status-text">WP Metnini Kopyala</span>
+                    </button>
+                    <a id="modal-wa-btn" href="https://wa.me/905511860484" target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>WhatsApp'a Gönder</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT UYGULAMA MANTIĞI -->
+    <script>
+        const WHATSAPP_PHONE = "905511860484";
+
+        // Panoya Kopyalama (iOS Safari Uyumlu)
+        async function copyTextSafely(text) {
+            if (navigator.clipboard && window.isSecureContext) {
+                try {
+                    await navigator.clipboard.writeText(text);
+                    return true;
+                } catch (_) {}
+            }
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.setAttribute("readonly", "");
+            textarea.style.position = "fixed";
+            textarea.style.top = "-9999px";
+            textarea.style.left = "-9999px";
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+            textarea.setSelectionRange(0, textarea.value.length);
+            let ok = false;
+            try {
+                ok = document.execCommand("copy");
+            } catch (err) {
+                console.error("Kopyalama hatası:", err);
+            }
+            document.body.removeChild(textarea);
+            return ok;
+        }
+
+        // Etkinlik Konfigürasyonları
+        const EVENT_CONFIG = {
+            mezuniyet: {
+                label: "Mezuniyet Balosu (Bilet)",
+                mode: "ticket",
+                showSchool: true,
+                stdPrice: 3500,
+                vipPrice: 4250
+            },
+            yilbasi: {
+                label: "Yılbaşı Galası (Bilet)",
+                mode: "ticket",
+                showSchool: false,
+                stdPrice: 1250,
+                vipPrice: 1650
+            },
+            dugun: {
+                label: "Düğün / Nikah Organizasyonu",
+                mode: "private"
+            },
+            sunnet: {
+                label: "Sünnet Düğünü & Şöleni",
+                mode: "private"
+            },
+            ozel: {
+                label: "Özel Tekne Kiralama & Kurumsal Davet",
+                mode: "private"
+            }
+        };
+
+        let currentEventKey = "mezuniyet";
+        let currentTicketPkg = "std"; // 'std' | 'vip'
+        let ticketQty = 1;
+        let currentSummaryText = "";
+
+        // Para birimi formatlayıcı
+        function formatCurrency(num) {
+            return num.toLocaleString("tr-TR") + " ₺";
+        }
+
+        // Kart üzerinden organizasyon seçimi ve forma kaydırma
+        function chooseEventFromCard(eventKey) {
+            selectEventType(eventKey);
+            const targetSection = document.getElementById("bilet-teklif");
+            if (targetSection) {
+                targetSection.scrollIntoView({ behavior: "smooth" });
+            }
+        }
+
+        // Etkinlik türünü değiştir ve formu güncelle
+        function selectEventType(eventKey) {
+            currentEventKey = eventKey;
+            const cfg = EVENT_CONFIG[eventKey];
+
+            // Buton stillerini güncelle
+            document.querySelectorAll(".event-type-btn").forEach(btn => {
+                const isSelected = btn.getAttribute("data-event") === eventKey;
+                const statusIcon = btn.querySelector("i:last-child");
+                if (isSelected) {
+                    btn.classList.remove("border-white/10", "bg-navy-900/70", "text-slate-300", "font-semibold");
+                    btn.classList.add("border-gold-400", "bg-navy-800", "text-white", "font-bold");
+                    if (statusIcon) {
+                        statusIcon.className = "fa-solid fa-circle-check text-gold-400";
+                    }
+                } else {
+                    btn.classList.remove("border-gold-400", "bg-navy-800", "text-white", "font-bold");
+                    btn.classList.add("border-white/10", "bg-navy-900/70", "text-slate-300", "font-semibold");
+                    if (statusIcon) {
+                        statusIcon.className = "fa-regular fa-circle text-slate-500";
+                    }
+                }
+            });
+
+            const ticketedFields = document.getElementById("ticketed-fields");
+            const privateFields = document.getElementById("private-org-fields");
+            const schoolWrapper = document.getElementById("school-field-wrapper");
+
+            if (cfg.mode === "ticket") {
+                ticketedFields.classList.remove("hidden");
+                privateFields.classList.add("hidden");
+                if (cfg.showSchool) {
+                    schoolWrapper.classList.remove("hidden");
+                } else {
+                    schoolWrapper.classList.add("hidden");
+                }
+                document.getElementById("pkg-std-price-label").textContent = formatCurrency(cfg.stdPrice);
+                document.getElementById("pkg-vip-price-label").textContent = formatCurrency(cfg.vipPrice);
+                updateTicketCalculation();
+            } else {
+                ticketedFields.classList.add("hidden");
+                privateFields.classList.remove("hidden");
+                updatePrivateQuoteCalculation();
+            }
+        }
+
+        // Bilet paketi seçimi ('std' veya 'vip')
+        function setTicketPackage(pkgKey) {
+            currentTicketPkg = pkgKey;
+            const stdCard = document.getElementById("card-pkg-std");
+            const vipCard = document.getElementById("card-pkg-vip");
+
+            if (pkgKey === "std") {
+                stdCard.className = "cursor-pointer rounded-2xl p-4 bg-navy-800 border-2 border-gold-400 transition-all";
+                vipCard.className = "cursor-pointer rounded-2xl p-4 bg-navy-950/70 border-2 border-white/10 hover:border-gold-500/40 transition-all";
+            } else {
+                vipCard.className = "cursor-pointer rounded-2xl p-4 bg-navy-800 border-2 border-gold-400 transition-all";
+                stdCard.className = "cursor-pointer rounded-2xl p-4 bg-navy-950/70 border-2 border-white/10 hover:border-gold-500/40 transition-all";
+            }
+            updateTicketCalculation();
+        }
+
+        // Biletli etkinlik tutar hesaplaması
+        function updateTicketCalculation() {
+            const cfg = EVENT_CONFIG[currentEventKey];
+            const unitPrice = currentTicketPkg === "std" ? cfg.stdPrice : cfg.vipPrice;
+            const pkgName = currentTicketPkg === "std" ? "Standart Yemekli Paket" : "VIP Gala & Fotoğraf Paketi";
+            const total = unitPrice * ticketQty;
+
+            document.getElementById("ticket-count-display").textContent = ticketQty;
+            document.getElementById("ticket-calc-title").textContent = pkgName;
+            document.getElementById("ticket-calc-sub").textContent = `${ticketQty} Kişi x ${formatCurrency(unitPrice)}`;
+            document.getElementById("ticket-total-try").textContent = formatCurrency(total);
+        }
+
+        // Özel organizasyon tahmini teklif hesaplaması
+        function updatePrivateQuoteCalculation() {
+            const cfg = EVENT_CONFIG[currentEventKey];
+            const guestCount = parseInt(document.getElementById("guest-slider").value, 10);
+            const cateringStyle = document.getElementById("catering-style").value;
+            const checkedExtras = Array.from(document.querySelectorAll(".extra-service-cb:checked")).map(cb => cb.value);
+
+            let perGuestRate = 950;
+            if (cateringStyle === "Kokteyl Düzeni") perGuestRate = 650;
+            if (cateringStyle === "Sadece Tekne Kiralama") perGuestRate = 400;
+
+            const baseBoatFee = 15000;
+            const extrasFee = checkedExtras.length * 7500;
+            const estimatedTotal = baseBoatFee + (guestCount * perGuestRate) + extrasFee;
+
+            document.getElementById("guest-count-badge").textContent = `${guestCount} Kişi`;
+            document.getElementById("org-summary-title").textContent = `${cfg.label} • ${guestCount} Davetli`;
+            document.getElementById("org-summary-sub").textContent =
+                checkedExtras.length > 0
+                    ? `${cateringStyle} • +${checkedExtras.length} Ek Hizmet`
+                    : `${cateringStyle} • Özel Tekne Tahsisi`;
+            document.getElementById("org-estimated-price").textContent = formatCurrency(estimatedTotal);
+
+            return { guestCount, cateringStyle, checkedExtras, estimatedTotal };
+        }
+
+        // Event Listeners Başlatma
+        document.addEventListener("DOMContentLoaded", () => {
+            // Varsayılan tarih olarak bugünden 14 gün sonrasını ayarla
+            const dateInput = document.getElementById("event-date");
+            const defaultDate = new Date();
+            defaultDate.setDate(defaultDate.getDate() + 14);
+            dateInput.value = defaultDate.toISOString().split("T")[0];
+
+            // Etkinlik seçici butonları
+            document.querySelectorAll(".event-type-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    selectEventType(btn.getAttribute("data-event"));
+                });
+            });
+
+            // Bilet adet butonları
+            document.getElementById("btn-qty-dec").addEventListener("click", () => {
+                if (ticketQty > 1) {
+                    ticketQty--;
+                    updateTicketCalculation();
+                }
+            });
+            document.getElementById("btn-qty-inc").addEventListener("click", () => {
+                if (ticketQty < 100) {
+                    ticketQty++;
+                    updateTicketCalculation();
+                }
+            });
+
+            // Özel organizasyon dinamik alan dinleyicileri
+            document.getElementById("guest-slider").addEventListener("input", updatePrivateQuoteCalculation);
+            document.getElementById("catering-style").addEventListener("change", updatePrivateQuoteCalculation);
+            document.querySelectorAll(".extra-service-cb").forEach(cb => {
+                cb.addEventListener("change", updatePrivateQuoteCalculation);
+            });
+
+            // Menü Sekmeleri (Tabs)
+            document.querySelectorAll(".menu-tab-btn").forEach(tabBtn => {
+                tabBtn.addEventListener("click", () => {
+                    const targetId = tabBtn.getAttribute("data-tab");
+
+                    document.querySelectorAll(".menu-tab-btn").forEach(b => {
+                        b.className = "menu-tab-btn px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-navy-800 text-slate-200 border border-gold-500/25 hover:border-gold-400/50 transition-all";
+                    });
+                    tabBtn.className = "menu-tab-btn px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold gold-gradient-bg text-navy-950 shadow-lg transition-all";
+
+                    document.querySelectorAll(".menu-tab-content").forEach(panel => {
+                        panel.classList.add("hidden");
+                    });
+                    document.getElementById(targetId).classList.remove("hidden");
+                });
+            });
+
+            // Mobil Menü Aç/Kapat
+            const mobileToggle = document.getElementById("mobile-menu-toggle");
+            const mobileMenu = document.getElementById("mobile-menu");
+            mobileToggle.addEventListener("click", () => {
+                mobileMenu.classList.toggle("hidden");
+            });
+            document.querySelectorAll(".mobile-nav-link").forEach(link => {
+                link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+            });
+
+            // SSS Akordeon
+            document.querySelectorAll(".accordion-trigger").forEach(trigger => {
+                trigger.addEventListener("click", () => {
+                    const panel = trigger.nextElementSibling;
+                    const icon = trigger.querySelector("i");
+                    panel.classList.toggle("hidden");
+                    icon.classList.toggle("rotate-180");
+                });
+            });
+
+            // Form Gönderimi ve Dijital Kart Oluşturma
+            const form = document.getElementById("reservation-form");
+            const validationBanner = document.getElementById("validation-banner");
+            const validationText = document.getElementById("validation-text");
+            const modal = document.getElementById("result-modal");
+            const modalCloseBtn = document.getElementById("modal-close-btn");
+            const modalCopyBtn = document.getElementById("modal-copy-btn");
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                const fullName = document.getElementById("full-name").value.trim();
+                const phone = document.getElementById("phone-number").value.trim();
+                const eventDate = document.getElementById("event-date").value;
+                const cfg = EVENT_CONFIG[currentEventKey];
+
+                if (!fullName || !phone || !eventDate) {
+                    validationText.textContent = "Lütfen Ad Soyad, Telefon Numarası ve Tarih Tercihi alanlarını doldurun.";
+                    validationBanner.classList.remove("hidden");
+                    return;
+                }
+
+                if (cfg.mode === "ticket" && cfg.showSchool) {
+                    const instName = document.getElementById("institution-name").value.trim();
+                    if (!instName) {
+                        validationText.textContent = "Lütfen Okul / Sınıf veya Kurum Adı bilgisini girin.";
+                        validationBanner.classList.remove("hidden");
+                        return;
+                    }
+                }
+
+                validationBanner.classList.add("hidden");
+
+                // Benzersiz Rezervasyon Kodu
+                const resCode = "OZN-2026-" + Math.floor(1000 + Math.random() * 9000);
+                document.getElementById("modal-res-code").textContent = resCode;
+                document.getElementById("modal-event-label").textContent = cfg.label;
+                document.getElementById("modal-guest-name").textContent = fullName;
+                document.getElementById("modal-event-date").textContent = eventDate;
+
+                if (cfg.mode === "ticket") {
+                    const unitPrice = currentTicketPkg === "std" ? cfg.stdPrice : cfg.vipPrice;
+                    const pkgName = currentTicketPkg === "std" ? "Standart Yemekli Paket" : "VIP Gala & Fotoğraf Paketi";
+                    const mainDish = document.getElementById("main-dish").value;
+                    const instName = document.getElementById("institution-name").value.trim();
+                    const total = unitPrice * ticketQty;
+
+                    document.getElementById("modal-card-heading").textContent = "DİJİTAL GALA BİLETİ";
+                    document.getElementById("modal-detail-1-label").textContent = cfg.showSchool ? "Okul / Kurum & Paket" : "Seçilen Paket";
+                    document.getElementById("modal-detail-1-val").textContent = cfg.showSchool ? `${instName} • ${pkgName}` : pkgName;
+                    document.getElementById("modal-detail-2-label").textContent = "Ana Yemek & Telefon";
+                    document.getElementById("modal-detail-2-val").textContent = `${mainDish} • ${phone}`;
+                    document.getElementById("modal-count-label").textContent = `${ticketQty} Kişi / Bilet`;
+                    document.getElementById("modal-total-amount").textContent = formatCurrency(total);
+
+                    currentSummaryText =
+                        `🚢 *ÖZENAY ORGANİZASYON — DİJİTAL BİLET KAYDI*\n\n` +
+                        `🎫 *Bilet Kodu:* ${resCode}\n` +
+                        `✨ *Etkinlik:* ${cfg.label}\n` +
+                        (cfg.showSchool ? `🏫 *Okul/Kurum:* ${instName}\n` : ``) +
+                        `👤 *Ad Soyad:* ${fullName}\n` +
+                        `📞 *Telefon:* ${phone}\n` +
+                        `📅 *Tarih:* ${eventDate}\n` +
+                        `📦 *Paket:* ${pkgName}\n` +
+                        `🍽️ *Ana Yemek:* ${mainDish}\n` +
+                        `🔢 *Bilet Adedi:* ${ticketQty} Kişi\n` +
+                        `💰 *Toplam Tutar:* ${formatCurrency(total)}\n\n` +
+                        `📲 Bilet ödemesi ve koltuk/masa onayı için bu mesajı ilettim.`;
+                } else {
+                    const quote = updatePrivateQuoteCalculation();
+                    const extrasStr = quote.checkedExtras.length > 0 ? quote.checkedExtras.join(", ") : "Standart Konsept";
+
+                    document.getElementById("modal-card-heading").textContent = "ORGANİZASYON TEKLİF KARTI";
+                    document.getElementById("modal-detail-1-label").textContent = "Davetli & Yemek Düzeni";
+                    document.getElementById("modal-detail-1-val").textContent = `${quote.guestCount} Davetli • ${quote.cateringStyle}`;
+                    document.getElementById("modal-detail-2-label").textContent = "Ek Hizmetler & Telefon";
+                    document.getElementById("modal-detail-2-val").textContent = `${extrasStr} • ${phone}`;
+                    document.getElementById("modal-count-label").textContent = `Tahmini Teklif (${quote.guestCount} Kişi)`;
+                    document.getElementById("modal-total-amount").textContent = formatCurrency(quote.estimatedTotal);
+
+                    currentSummaryText =
+                        `🚢 *ÖZENAY ORGANİZASYON — ORGANİZASYON TEKLİFİ*\n\n` +
+                        `📋 *Teklif Kodu:* ${resCode}\n` +
+                        `🎉 *Organizasyon:* ${cfg.label}\n` +
+                        `👤 *Ad Soyad:* ${fullName}\n` +
+                        `📞 *Telefon:* ${phone}\n` +
+                        `📅 *Planlanan Tarih:* ${eventDate}\n` +
+                        `👥 *Tahmini Davetli:* ${quote.guestCount} Kişi\n` +
+                        `🍽️ *Yemek Düzeni:* ${quote.cateringStyle}\n` +
+                        `✨ *Ek Hizmetler:* ${extrasStr}\n` +
+                        `💰 *Tahmini Paket Tutarı:* ${formatCurrency(quote.estimatedTotal)}\n\n` +
+                        `📲 Detaylı teklif ve tekne müsaitliği için bu mesajı ilettim.`;
+                }
+
+                const waLink = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(currentSummaryText)}`;
+                document.getElementById("modal-wa-btn").href = waLink;
+
+                if (modal) {
+                    modal.classList.remove("hidden");
+                    modal.classList.add("flex");
+                }
+            });
+
+            // Modal Kapatma
+            if (modalCloseBtn && modal) {
+                modalCloseBtn.addEventListener("click", () => {
+                    modal.classList.add("hidden");
+                    modal.classList.remove("flex");
+                });
+            }
+            if (modal) {
+                modal.addEventListener("click", (e) => {
+                    if (e.target === modal) {
+                        modal.classList.add("hidden");
+                        modal.classList.remove("flex");
+                    }
+                });
+            }
+
+            // Panoya Kopyalama
+            if (modalCopyBtn) {
+                modalCopyBtn.addEventListener("click", async () => {
+                    if (!currentSummaryText) return;
+                    const copied = await copyTextSafely(currentSummaryText);
+                    if (copied) {
+                        const statusEl = document.getElementById("copy-status-text");
+                        if (statusEl) {
+                            statusEl.textContent = "WP Metni Kopyalandı!";
+                            setTimeout(() => { statusEl.textContent = "WP Metnini Kopyala"; }, 2000);
+                        }
+                    }
+                });
+            }
+
+            // Site bağlantısını paylaşma / kopyalama yardımcısı
+            const shareBtn = document.getElementById("share-site-btn");
+            if (shareBtn) {
+                shareBtn.addEventListener("click", async () => {
+                    const shareLabel = document.getElementById("share-btn-label");
+                    const pageUrl = window.location.href;
+                    const shareTitle = "Özenay Organizasyon | Bilet & Teklif Sistemi";
+
+                    if (navigator.share) {
+                        try {
+                            await navigator.share({ title: shareTitle, url: pageUrl });
+                            shareLabel.textContent = "Paylaşıldı!";
+                            setTimeout(() => { shareLabel.textContent = "Site Bağlantısını Paylaş"; }, 2000);
+                            return;
+                        } catch (_) {}
+                    }
+
+                    const copied = await copyTextSafely(pageUrl);
+                    if (copied && shareLabel) {
+                        shareLabel.textContent = "Bağlantı Kopyalandı!";
+                        setTimeout(() => { shareLabel.textContent = "Site Bağlantısını Paylaş"; }, 2000);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
